@@ -1,0 +1,24 @@
+{
+  "network": "Arbitrum Sepolia",
+  "chainId": 421614,
+  "policyEngine": "0x3e2888395c360889dd39102ed03345e614e72b3c",
+  "agentWallet": "0x0c2abfebff30b5fe685ebd262e3bd41ec7af7fca",
+  "agentShop": "0x23ef7ff531017d4d1f55dd4a54d93d60c9801d9b",
+  "owner": "0xf1ce7866c8f3c9755320f50474c41dc5e81c2ae0",
+  "agent": "0x7Fe8960b4a4B296960b3e208fcfB8D070A9D79d1",
+  "policy": {
+    "maxPerTx": "0.002 ETH",
+    "dailyCap": "0.005 ETH",
+    "cooldownSeconds": 30,
+    "allowlist": [
+      "0x23ef7ff531017d4d1f55dd4a54d93d60c9801d9b"
+    ]
+  },
+  "txs": {
+    "buyInPolicy": "0x992fba37d7fafacd21528aa231eb1089fd011f247e5c5870e676749b6db4709c",
+    "buyOverCap": null,
+    "buyCooldown": null,
+    "buyAfterCooldown": "0xb1f9202db5f75e3a0a4a97ce6e1a5c616c9136f9be05df46fa5317eb8a403de9",
+    "buyAfterRevoke": null
+  }
+}
